@@ -4,7 +4,7 @@ Welcome to the WLEmptyState wiki!
 * ~Adding support for `UICollectionView`.~  [#27](https://github.com/wizeline/WLEmptyState/pull/27)
 * ~Add Carthage support.~ [#31](https://github.com/wizeline/WLEmptyState/pull/31)
 * Increase code coverage.
-* Adding support of custom views.
+* ~Adding support of custom views.~
 
 # Backlog
 * Adding support for `UIScrollView`.
